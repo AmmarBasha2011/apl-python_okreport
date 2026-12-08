@@ -1,0 +1,20 @@
+{
+  "name": "python_okreport",
+  "package": "python-okreport",
+  "version": "1.0.0",
+  "title": "مكتبة python_okreport — مكتبة okreport للغة APL للغة APL",
+  "description": "مكتبة okreport للغة APL. كلمات عربية للغة APL تلف حزمة okreport.",
+  "entry": "python_okreport_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-okreport"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "python_okreport"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-python_okreport"
+}
